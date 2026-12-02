@@ -1,0 +1,131 @@
+Burn,ID,Month,Species,Covariate,DOF,Estimate,Low,High
+Gaston (A),Gaston,1,Cat,Burnt,50,0.05,-1.59,1.69
+Gaston (A),Gaston,1,Cat,Unburnt Edge,50,0.53,-1.09,2.15
+Gaston (A),Gaston,2,Cat,Burnt,9,2.07,0,4.14
+Gaston (A),Gaston,2,Cat,Unburnt Edge,9,2.51,0.47,4.55
+Gaston (A),Gaston,3,Cat,Burnt,13,1.21,-0.75,3.16
+Gaston (A),Gaston,3,Cat,Unburnt Edge,13,1.39,-0.65,3.43
+Gaston (A),Gaston,4,Cat,Burnt,13,0.94,-1.37,3.25
+Gaston (A),Gaston,4,Cat,Unburnt Edge,13,1.74,-0.25,3.73
+Gaston (A),Gaston,5,Cat,Burnt,6,-0.19,-3.9,3.52
+Gaston (A),Gaston,5,Cat,Unburnt Edge,6,1.73,-0.74,4.2
+Gaston (B),Gaston,1,Cat,Burnt,80,-0.33,-2.77,2.1
+Gaston (B),Gaston,1,Cat,Unburnt Edge,80,0.21,-1.21,1.64
+Gaston (B),Gaston,2,Cat,Burnt,11,2.27,0.1,4.45
+Gaston (B),Gaston,2,Cat,Unburnt Edge,11,1.77,-0.32,3.85
+Gaston (B),Gaston,3,Cat,Burnt,7,1.08,-2.96,5.12
+Gaston (B),Gaston,3,Cat,Unburnt Edge,7,-1.22,-10.49,8.04
+Jaffar (A),Jaffar,1,Cat,Burnt,45,0.1,-0.66,0.86
+Jaffar (A),Jaffar,1,Cat,Unburnt Edge,45,-0.33,-1.25,0.58
+Jaffar (A),Jaffar,2,Cat,Burnt,13,1.54,0.53,2.54
+Jaffar (A),Jaffar,2,Cat,Unburnt Edge,13,1.59,0.6,2.59
+Jaffar (A),Jaffar,3,Cat,Burnt,21,1.17,0.34,2
+Jaffar (A),Jaffar,3,Cat,Unburnt Edge,21,0.76,-0.14,1.67
+Jaffar (A),Jaffar,4,Cat,Burnt,23,0.58,-0.34,1.51
+Jaffar (A),Jaffar,4,Cat,Unburnt Edge,23,0.54,-0.41,1.49
+Jaffar (A),Jaffar,5,Cat,Burnt,24,0.2,-0.85,1.24
+Jaffar (A),Jaffar,5,Cat,Unburnt Edge,24,0.5,-0.46,1.45
+Jaffar (A),Jaffar,6,Cat,Burnt,23,-0.63,-2.1,0.84
+Jaffar (A),Jaffar,6,Cat,Unburnt Edge,23,-0.5,-1.9,0.91
+Jaffar (A),Jaffar,7,Cat,Burnt,21,-0.6,-1.92,0.72
+Jaffar (A),Jaffar,7,Cat,Unburnt Edge,21,-0.13,-1.29,1.04
+Jaffar (A),Jaffar,8,Cat,Burnt,37,-1.64,-3.04,-0.24
+Jaffar (A),Jaffar,8,Cat,Unburnt Edge,37,-0.58,-1.51,0.34
+Jaffar (B),Jaffar,1,Cat,Burnt,24,,,
+Jaffar (B),Jaffar,1,Cat,Unburnt Edge,24,,,
+Jaffar (B),Jaffar,2,Cat,Burnt,20,1.71,-0.26,3.68
+Jaffar (B),Jaffar,2,Cat,Unburnt Edge,20,2,0.18,3.82
+Jaffar (B),Jaffar,3,Cat,Burnt,26,2.51,-0.01,5.03
+Jaffar (B),Jaffar,3,Cat,Unburnt Edge,26,1.84,-1.1,4.79
+Jaffar (B),Jaffar,4,Cat,Burnt,39,4.01,0.71,7.31
+Jaffar (B),Jaffar,4,Cat,Unburnt Edge,39,4.29,1.65,6.93
+Jaffar (B),Jaffar,5,Cat,Burnt,36,2.17,0.19,4.14
+Jaffar (B),Jaffar,5,Cat,Unburnt Edge,36,2.38,0.57,4.19
+Jaffar (B),Jaffar,6,Cat,Burnt,34,,,
+Jaffar (B),Jaffar,6,Cat,Unburnt Edge,34,2.06,-0.72,4.83
+Jaffar (B),Jaffar,7,Cat,Burnt,20,-1.06,-5.03,2.91
+Jaffar (B),Jaffar,7,Cat,Unburnt Edge,20,1.48,-0.15,3.12
+Jaffar (B),Jaffar,8,Cat,Burnt,19,0.22,-2.76,3.2
+Jaffar (B),Jaffar,8,Cat,Unburnt Edge,19,1,-1.38,3.37
+Aegon,Aegon,1,Cat,Burnt,15,-0.21,-2.23,1.8
+Aegon,Aegon,1,Cat,Unburnt Edge,15,0.41,-0.93,1.76
+Aegon,Aegon,2,Cat,Burnt,15,-0.44,-2.52,1.64
+Aegon,Aegon,2,Cat,Unburnt Edge,15,-0.16,-1.73,1.41
+Aegon,Aegon,3,Cat,Burnt,17,-0.16,-2.22,1.89
+Aegon,Aegon,3,Cat,Unburnt Edge,17,0.39,-0.99,1.78
+Aegon,Aegon,4,Cat,Burnt,19,0.1,-1.51,1.71
+Aegon,Aegon,4,Cat,Unburnt Edge,19,0.55,-0.63,1.74
+Aegon,Aegon,5,Cat,Burnt,13,-1.28,-4.95,2.39
+Aegon,Aegon,5,Cat,Unburnt Edge,13,-0.25,-2.23,1.72
+Aegon,Aegon,6,Cat,Burnt,13,-0.43,-3.39,2.53
+Aegon,Aegon,6,Cat,Unburnt Edge,13,0.05,-1.97,2.08
+Aegon,Aegon,7,Cat,Burnt,13,-0.79,-3.77,2.19
+Aegon,Aegon,7,Cat,Unburnt Edge,13,0.39,-1.15,1.93
+Maleficent,Maleficent,1,Fox,Burnt,6,,,
+Maleficent,Maleficent,1,Fox,Unburnt Edge,6,,,
+Maleficent,Maleficent,2,Fox,Burnt,136,2.31,1.68,2.95
+Maleficent,Maleficent,2,Fox,Unburnt Edge,136,1.7,1.04,2.35
+Maleficent,Maleficent,3,Fox,Burnt,122,1.31,0.47,2.15
+Maleficent,Maleficent,3,Fox,Unburnt Edge,122,0.73,-0.12,1.59
+Maleficent,Maleficent,4,Fox,Burnt,122,1.63,0.84,2.41
+Maleficent,Maleficent,4,Fox,Unburnt Edge,122,1.57,0.9,2.24
+Maleficent,Maleficent,5,Fox,Burnt,121,1.46,0.48,2.43
+Maleficent,Maleficent,5,Fox,Unburnt Edge,121,1.29,0.45,2.12
+Maleficent,Maleficent,6,Fox,Burnt,132,0.81,0.03,1.58
+Maleficent,Maleficent,6,Fox,Unburnt Edge,132,1.13,0.53,1.74
+Maleficent,Maleficent,7,Fox,Burnt,104,0.91,-0.49,2.31
+Maleficent,Maleficent,7,Fox,Unburnt Edge,104,1,-0.08,2.09
+Maleficent,Maleficent,8,Fox,Burnt,128,1.4,-0.21,3.02
+Maleficent,Maleficent,8,Fox,Unburnt Edge,128,1.81,0.69,2.93
+Maleficent,Maleficent,9,Fox,Burnt,30,,,
+Maleficent,Maleficent,9,Fox,Unburnt Edge,30,,,
+Yzma,Yzma,1,Fox,Burnt,309,-1.33,-1.86,-0.8
+Yzma,Yzma,1,Fox,Unburnt Edge,309,-0.98,-1.32,-0.63
+Yzma,Yzma,2,Fox,Burnt,237,0.09,-0.37,0.55
+Yzma,Yzma,2,Fox,Unburnt Edge,237,-0.24,-0.62,0.15
+Yzma,Yzma,3,Fox,Burnt,229,0.96,0.28,1.65
+Yzma,Yzma,3,Fox,Unburnt Edge,229,0.09,-0.4,0.58
+Yzma,Yzma,4,Fox,Burnt,162,-0.24,-1.15,0.68
+Yzma,Yzma,4,Fox,Unburnt Edge,162,0.22,-0.3,0.73
+Yzma,Yzma,5,Fox,Burnt,250,,,
+Yzma,Yzma,5,Fox,Unburnt Edge,250,-0.73,-1.56,0.09
+Scar,Scar,1,Fox,Burnt,273,0.23,-1.9,2.36
+Scar,Scar,1,Fox,Unburnt Edge,273,1.24,0.53,1.94
+Scar,Scar,2,Fox,Burnt,89,1.98,1.16,2.79
+Scar,Scar,2,Fox,Unburnt Edge,89,0.92,0.17,1.68
+Scar,Scar,3,Fox,Burnt,44,-0.26,-3.99,3.46
+Scar,Scar,3,Fox,Unburnt Edge,44,1.01,-0.15,2.17
+Ursula,Ursula,1,Fox,Burnt,45,,,
+Ursula,Ursula,1,Fox,Unburnt Edge,45,-0.79,-2.05,0.47
+Ursula,Ursula,2,Fox,Burnt,72,-4.46,-8.09,-0.83
+Ursula,Ursula,2,Fox,Unburnt Edge,72,-1.83,-3.07,-0.6
+Ursula,Ursula,3,Fox,Burnt,108,-3.89,-6.98,-0.8
+Ursula,Ursula,3,Fox,Unburnt Edge,108,-1.16,-2.09,-0.23
+Ursula,Ursula,4,Fox,Burnt,100,,,
+Ursula,Ursula,4,Fox,Unburnt Edge,100,-1.36,-2.3,-0.42
+Ursula,Ursula,5,Fox,Burnt,98,,,
+Ursula,Ursula,5,Fox,Unburnt Edge,98,-2.96,-4.76,-1.17
+Ursula,Ursula,6,Fox,Burnt,105,,,
+Ursula,Ursula,6,Fox,Unburnt Edge,105,-3.61,-6.4,-0.82
+Ursula,Ursula,7,Fox,Burnt,67,,,
+Ursula,Ursula,7,Fox,Unburnt Edge,67,-2.97,-6.19,0.26
+Ursula,Ursula,8,Fox,Burnt,77,,,
+Ursula,Ursula,8,Fox,Unburnt Edge,77,-3.21,-6.39,-0.03
+Ursula,Ursula,9,Fox,Burnt,98,-1.78,-4.83,1.28
+Ursula,Ursula,9,Fox,Unburnt Edge,98,-1.52,-3.37,0.33
+Aerys,Aerys,1,Fox,Burnt,209,,,
+Aerys,Aerys,1,Fox,Unburnt Edge,209,-0.66,-2.78,1.46
+Aerys,Aerys,2,Fox,Burnt,100,-0.46,-6.24,5.32
+Aerys,Aerys,2,Fox,Unburnt Edge,100,-0.01,-2.58,2.55
+Aerys,Aerys,3,Fox,Burnt,104,-0.43,-2.96,2.1
+Aerys,Aerys,3,Fox,Unburnt Edge,104,-1.52,-3.88,0.84
+Aerys,Aerys,4,Fox,Burnt,81,,,
+Aerys,Aerys,4,Fox,Unburnt Edge,81,,,
+Aerys,Aerys,5,Fox,Burnt,58,,,
+Aerys,Aerys,5,Fox,Unburnt Edge,58,,,
+Cruella,Cruella,1,Fox,Burnt,825,-1.12,-3.91,1.66
+Cruella,Cruella,1,Fox,Unburnt Edge,825,-1.31,-2.58,-0.04
+Cruella,Cruella,2,Fox,Burnt,113,,,
+Cruella,Cruella,2,Fox,Unburnt Edge,113,-1.52,-4.24,1.2
+Cruella,Cruella,3,Fox,Burnt,73,,,
+Cruella,Cruella,3,Fox,Unburnt Edge,73,,,
